@@ -3,13 +3,11 @@ This is a guide for anyone who is interested in learning computer science throug
 ## How To Get Started 
 * All the course materials are online and free! Here is the link to the course page: http://web.stanford.edu/class/archive/cs/cs106b/cs106b.1164//handouts/overview.
 
-* Lectures can be found over at:
-* https://www.youtube.com/playlist?list=PLT0wqqmbAFnfdRRCnzqY943MDyaNa3KSy
+* Lectures can be found over at: https://www.youtube.com/playlist?list=PLT0wqqmbAFnfdRRCnzqY943MDyaNa3KSy
 
 * For the latest version of the software, make sure to visit the student version of the course page: http://web.stanford.edu/class/cs106b/
 
-* Here is the link to the course reader (taken from the 2015 Winter run of this course):
-* http://web.stanford.edu/class/archive/cs/cs106b/cs106b.1154/materials/CS106BX-Reader.pdf
+* Here is the link to the course reader (taken from the 2015 Winter run of this course): http://web.stanford.edu/class/archive/cs/cs106b/cs106b.1154/materials/CS106BX-Reader.pdf
 
 ## Suggested Assignments Week 1
 * Download and set up QT creator (the software you will be using): http://web.stanford.edu/class/cs106a/handouts/eclipse.html
@@ -23,7 +21,7 @@ This is a guide for anyone who is interested in learning computer science throug
 * Extra Credit: Post your answers on Github. If you have a mac, simply download Github for Mac and sync your folder where you keep your assignments with github by creating a "new repository". It will automatically detect any changes you make to the folder (adding new assignments / answers for example), which you'll be able to commit and sync as well. Here is how to set up git for windows: http://help.github.com/win-set-up-git/. You might need to use your terminal to get this fully set up. Ask your developer friends for help if you need to! 
 
 
-//The remainder is just a placeholder and have not been created.
+#The remainder is just a placeholder and have not been created.
 ## Suggested Assignments Week 3
 * Watch Lectures 4 and 5: http://see.stanford.edu/see/lecturelist.aspx?coll=824a47e1-135f-4508-a5aa-866adcae1111 
 
