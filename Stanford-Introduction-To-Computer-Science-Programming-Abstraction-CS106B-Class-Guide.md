@@ -21,82 +21,82 @@ This is a guide for anyone who is interested in learning computer science throug
 * Extra Credit: Post your answers on Github. If you have a mac, simply download Github for Mac and sync your folder where you keep your assignments with github by creating a "new repository". It will automatically detect any changes you make to the folder (adding new assignments / answers for example), which you'll be able to commit and sync as well. Here is how to set up git for windows: http://help.github.com/win-set-up-git/. You might need to use your terminal to get this fully set up. Ask your developer friends for help if you need to! 
 
 ##week 3
-•	Finish Assignment 1
-•	Watch lecture 5
+* Finish Assignment 1
+* Watch lecture 5
 
 ##Week 4
-•	Watch lecture 6 and 7 (Video for 7 is not available, consider first two videos on Recursion from here instead of lectures 6 and 7). 
-•	Start Assignment 2
+* Watch lecture 6 and 7 (Video for 7 is not available, consider first two videos on Recursion from here instead of lectures 6 and 7). 
+* Start Assignment 2
 
 ##Week 5
-•	Watch lecture 8 
-•	Finish Assignment 2
-•	Finish Section 2
+* Watch lecture 8 
+* Finish Assignment 2
+* Finish Section 2
 
 ##Week 6
-•	Start Assignment 3
-•	Watch lecture 9 and 10
+* Start Assignment 3
+* Watch lecture 9 and 10
 
 ##Week 7 
-•	Watch lecture 10 and 11
-•	Finish Assignment 3
-•	Question 1 and 2 of Section 3
+* Watch lecture 10 and 11
+* Finish Assignment 3
+* Question 1 and 2 of Section 3
 
 ##Week 8 
-•	Watch lecture 12
-•	Finish Section 3
-•	Start assignment 4
+* Watch lecture 12
+* Finish Section 3
+* Start assignment 4
 
 ##Week 9 
-•	Finish Assignment 4
-•	Watch lecture 13 and 14
+* Finish Assignment 4
+* Watch lecture 13 and 14
 
 ##Week 10 
-•	Watch lecture 15
-•	Finish section 4
+* Watch lecture 15
+* Finish section 4
 
 ##Week 11
-•	Do Midterms
+* Do Midterms
 
 ##Week 12
-•	Watch lecture 16 and 17
-•	Start assignment 5
+* Watch lecture 16 and 17
+* Start assignment 5
 
 ##Week 13
-•	Finish Assignment 5 
-•	Finish section 5
+* Finish Assignment 5 
+* Finish section 5
 
 ##Week 14
-•	Watch lecture 18 and 19 
-•	Attempt to finish section 6, if prove to be outside of syllabus because it is outdated, do section 7 instead
+* Watch lecture 18 and 19 
+* Attempt to finish section 6, if prove to be outside of syllabus because it is outdated, do section 7 instead
 
 ##Week 15
-•	Start Assignment 6 
+* Start Assignment 6 
 
 ##Week 16 
-•	Finish assignment 6
-•	Watch lecture 20 and 21
+* Finish assignment 6
+* Watch lecture 20 and 21
 
 ##Week 17
-•	Watch lecture 22
-•	Start Assignment 7
+* Watch lecture 22
+* Start Assignment 7
 
 ##Week 18
-•	Finish assignment 7 
-•	Watch lecture 23 and 24
-•	Section 6 if not previously attempted
+* Finish assignment 7 
+* Watch lecture 23 and 24
+* Section 6 if not previously attempted
 
 ##Week 19 
-•	Watch lecture 25 and 26
-•	Finish section 8
+* Watch lecture 25 and 26
+* Finish section 8
 
 ##Week 20
-•	Section 7 on this page (Under CodeStepByStep)
-•	Finish Section 9
+* Section 7 on this page (Under CodeStepByStep)
+* Finish Section 9
 
 ##Week 21
-•	Watch lecture 27 and 28
-•	Section 9 on this page (Under CodeStepByStep)
+* Watch lecture 27 and 28
+* Section 9 on this page (Under CodeStepByStep)
 
 ##Week 22
-•	Practice Final
+* Practice Final
