@@ -3,7 +3,8 @@ This is a guide for anyone who is interested in learning computer science throug
 ## How To Get Started 
 * All the course materials are online and free! Here is the link to the course page: http://web.stanford.edu/class/archive/cs/cs106b/cs106b.1164//handouts/overview.
 
-* Lectures can be found over at: https://www.youtube.com/playlist?list=PLT0wqqmbAFnfdRRCnzqY943MDyaNa3KSy
+* Lectures can be found over at: https://www.youtube.com/playlist?list=PLoCMsyE1cvdWiqgyzwAz_uGLSHsuYZlMX
+**DO NOTE THAT MOST (IF NOT ALL) LINKS IN THE DESCRIPTION ARE DEAD, USE THE LINK ABOVE FOR VIDEOS!**
 
 * For the latest version of the software, make sure to visit the student version of the course page: http://web.stanford.edu/class/cs106b/
 
