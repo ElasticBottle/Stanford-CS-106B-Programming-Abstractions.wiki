@@ -10,7 +10,7 @@ This is a guide for anyone who is interested in learning computer science throug
 * Here is the link to the course reader (taken from the 2015 Winter run of this course): http://web.stanford.edu/class/archive/cs/cs106b/cs106b.1154/materials/CS106BX-Reader.pdf
 
 ## Suggested Assignments Week 1
-* Download and set up QT creator (the software you will be using): http://web.stanford.edu/class/cs106a/handouts/eclipse.html
+* Download and set up QT creator (the software you will be using): http://web.stanford.edu/class/archive/cs/cs106b/cs106b.1164//handouts/qt-creator.html
 * Complete watching Lectures 1 and 2 - the first lecture is more about class formalities, so you can probably skip most of it. 
 * Get started on Assignment 1 over at http://web.stanford.edu/class/archive/cs/cs106b/cs106b.1164//assn/life.html
 
